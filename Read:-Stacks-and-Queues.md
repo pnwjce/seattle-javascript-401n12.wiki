@@ -5,9 +5,9 @@
 - TOP is exactly what it sounds like, you are the TOP dog, when you are at the TOP of the stack.
 - when you PEEK, you only get to see the TOP dog, like looking at the TOP card in a card game. 
 
-**F**irst **I**n **L**ast **O**ut (FILO) - If you put people into a closet, the first person in is going to have to be the last person of the closet. 
+**F**irst **I**n **L**ast **O**ut (**FILO**) - If you put people into a closet, the first person in is going to have to be the last person of the closet. 
 
-**L**ast **I**n **F**irst **O**ut (LIFO) - Same closet, the last person shoved in will be the first person back out. 
+**L**ast **I**n **F**irst **O**ut (**LIFO**) - Same closet, the last person shoved in will be the first person back out. 
 
 **Queue Vocab -** 
 
@@ -17,6 +17,6 @@ Front - you are at the TOP of the stack or the FRONT of the the queue.
 Rear - you are at the end of the stack or the REAR of the queue. 
 Peek - Still only peeking at the TOP.
 
-**F**irst **I**n **F**irst **O**ut (FIFO) - Like in a tube, the traffic moves only one direction and there is only one exit. 
+**F**irst **I**n **F**irst **O**ut (**FIFO**) - Like in a tube, the traffic moves only one direction and there is only one exit. 
 
-**L**ast **I**n **L**ast **O**ut (LILO) - Same tube, so similar concept. 
+**L**ast **I**n **L**ast **O**ut (**LILO**) - Same tube, so similar concept. 
