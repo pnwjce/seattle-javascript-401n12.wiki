@@ -16,3 +16,7 @@ Dequeue - Still thinking in Spanish, these are items that were _de_ queue, so th
 Front - you are at the TOP of the stack or the FRONT of the the queue.
 Rear - you are at the end of the stack or the REAR of the queue. 
 Peek - Still only peeking at the TOP.
+
+**F**irst **I**n **F**irst **O**ut - Like in a tube, the traffic moves only one direction and there is only one exit. 
+
+**L**ast **I**n **L**ast **O**ut - Same tube, so similar concept. 
