@@ -6,6 +6,7 @@ Stack Vocab -
 - when you PEEK, you only get to see the TOP dog, like looking at the TOP card in a card game. 
 
 **F**irst **I**n **L**ast **O**ut - If you put people into a closet, the first person in is going to have to be the last person of the closet. 
+
 **L**ast **I**n **F**irst **O**ut - Same closet, the last person shoved in will be the first person back out. 
 
 Queue Vocab - 
