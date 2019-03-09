@@ -1,4 +1,4 @@
-Stack Vocab -
+**Stack Vocab -**
 
 - adding items you PUSH them, like babies are PUSHed out when they are added to this world.
 - removing items you POP them, like when you get POPPED by the cops and they remove you.
@@ -9,7 +9,7 @@ Stack Vocab -
 
 **L**ast **I**n **F**irst **O**ut - Same closet, the last person shoved in will be the first person back out. 
 
-Queue Vocab - 
+**Queue Vocab -** 
 
 Enqueue - Think in Spanish, these are items that are _en_ queue, aka _in_.
 Dequeue - Still thinking in Spanish, these are items that were _de_ queue, so they were _of_ the queue but have been removed. 
