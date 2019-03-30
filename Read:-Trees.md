@@ -17,14 +17,16 @@ Edge - the link between 2 elements (nodes)
 
 Leaf - a element (node) without children
 
-Height - the number of edges from root to bottommost element (node)
+Depth - the number of edges from the element to the root
+
+Height - the number of edges from element to bottommost element (node)
 
 
 
 **How we traverse**
 
 
-**Depth (height) First**
+**Depth First**
 
 * Preorder - Root, Left, Right
 
