@@ -13,4 +13,4 @@ Notes:
 
 - So many elements can have the same 'value' but contain differing strings, the index for the elements can be the same, but at differing points on the linked list. 
 
-- 
+- The hash function assigns the value to an index. If you then search for that index location with the key, the hash function should return the assigned value. 
