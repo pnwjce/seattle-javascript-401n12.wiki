@@ -1,1 +1,11 @@
-Thoughts
+**Routing and Middleware**
+
+Express 4.0
+
+Terms - 
+
+* Router - a mini express application that comes with routing API's (more properties listed [https://expressjs.com/en/api.html#app](https://expressjs.com/en/api.html#app).
+  * .use - puts the specified middleware function(s) at the specified path, function is then executed when the base (??) of the requested path matches path.
+  * .get - sends HTTP GET requests to the specified path with the specified callback functions.
+  * .param - adding parameters to our callback function(s).
+  
